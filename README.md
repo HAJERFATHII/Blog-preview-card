@@ -4,7 +4,7 @@ A responsive blog preview card built as part of a Frontend Mentor challenge. The
 
 ## Preview
 
-<!-- Add your project screenshot here -->
+![Blog Preview Card Screenshot](preview.jpg)
 
 ## Technologies
 
@@ -39,7 +39,7 @@ A responsive blog preview card built as part of a Frontend Mentor challenge. The
 
 ## Live Demo
 
-[View Live Demo](YOUR_LIVE_SITE_URL)
+[View Live Demo](https://hajerfathii.github.io/Blog-preview-card/)
 
 ## Challenge
 
