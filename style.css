@@ -1,0 +1,113 @@
+html {
+    background-color: hsl(47, 88%, 63%);
+}
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+/*  */
+
+body {
+    font-family: 'Figtree', sans-serif;
+}
+
+.p5 p , .p3 h1 , .smallbx h5 {
+    font-weight: 800;
+}
+
+
+
+main {
+    display : flex ;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+    
+}
+
+.bx {
+    display: flex;
+
+    background-color: hsl(0, 0%, 100%);
+    
+    border-radius: 20px;
+    padding: 16px ;
+    width: 320px;
+    gap: 16px ;
+
+    flex-direction: column;
+    box-shadow: 10px 10px 0 0 black ;
+
+    border-style: solid;
+    border-color: black;
+    border-width: 1px;
+}
+
+
+.img img{
+    width: 100%;
+    height: auto ;
+    border-radius: 5%;
+}
+
+
+.smallbx {
+    display: flex;
+    background-color: hsl(47, 88%, 63%);
+    
+    padding: 5px 10px;
+    width: fit-content;
+    /* height: 25px; */
+    border-radius: 5%;
+    
+    justify-content: center;
+}
+
+.smallbx h5 {
+    display: flex;
+    align-items: center; 
+
+}
+
+.p2 p {
+    font-size: 14px;
+}
+
+
+.p3 h1 {
+    color: hsl(0, 0%, 7%) ;
+    font-size: 21px;
+
+}
+
+.p3 h1:hover {
+    cursor: pointer;
+    color : hsl(47, 88%, 63%) ;
+}
+
+
+.p4 {
+    color : hsl(0, 0%, 42%) ;
+    font-size: 16px;
+}
+
+
+.p5 {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    
+    /* justify-content: flex-start; */
+}
+
+.p5 .img2 img {
+    width: 30px;
+    height: 30px;
+}
+
+
