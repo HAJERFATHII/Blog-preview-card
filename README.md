@@ -17,24 +17,32 @@ A responsive blog preview card built as part of a Frontend Mentor challenge. The
 
 ## Features
 
-- Blog preview card layout.
+- Responsive layout for mobile and desktop screens.
     
-- Custom typography and styling.
+- Blog preview card layout using CSS Flexbox.
+    
+- Custom typography using Google Fonts.
     
 - Hover effect on the article title.
     
-- Responsive design.
+- Styled card with borders, rounded corners, and box shadow.
     
 
 ## What I Practiced
 
 - Structuring content using semantic HTML.
     
-- CSS Flexbox for layout and alignment.
+- Using CSS Flexbox for alignment and positioning.
     
-- Working with spacing, borders, shadows, and typography.
+- Understanding the difference between `justify-content` and `align-items`.
     
-- Using Google Fonts.
+- Working with padding, margins, and gap.
+    
+- Controlling image dimensions while maintaining aspect ratio.
+    
+- Managing typography and colors using CSS.
+    
+- Applying hover effects using CSS pseudo-classes.
     
 
 ## Live Demo
