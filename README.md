@@ -47,4 +47,4 @@ A responsive blog preview card built as part of a Frontend Mentor challenge. The
 
 ## Author
 
-YOUR_NAME
+Hajer Fathi Imam
