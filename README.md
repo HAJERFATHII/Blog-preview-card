@@ -1,6 +1,3 @@
-# Blog Preview Card
-
-A responsive blog preview card built as part of a Frontend Mentor challenge. The project focuses on recreating a clean and simple card layout using HTML and CSS.
 
 ## Preview
 
@@ -28,23 +25,6 @@ A responsive blog preview card built as part of a Frontend Mentor challenge. The
 - Styled card with borders, rounded corners, and box shadow.
     
 
-## What I Practiced
-
-- Structuring content using semantic HTML.
-    
-- Using CSS Flexbox for alignment and positioning.
-    
-- Understanding the difference between `justify-content` and `align-items`.
-    
-- Working with padding, margins, and gap.
-    
-- Controlling image dimensions while maintaining aspect ratio.
-    
-- Managing typography and colors using CSS.
-    
-- Applying hover effects using CSS pseudo-classes.
-    
-
 ## Live Demo
 
 [View Live Demo](https://hajerfathii.github.io/Blog-preview-card/)
@@ -53,6 +33,4 @@ A responsive blog preview card built as part of a Frontend Mentor challenge. The
 
 [Frontend Mentor Challenge](https://www.frontendmentor.io/challenges/blog-preview-card-ckPaj01IcS)
 
-## Author
 
-Hajer Fathi Imam
